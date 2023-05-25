@@ -1,4 +1,4 @@
-## Projeyi geliştirirken faydalandığım teknolojilerden bahsetmek istiyorum.
+**Projeyi geliştirirken faydalandığım teknolojilerden bahsetmek istiyorum.**
 
 * Geliştirme Ortamı: IntelliJ Idea Community Edition 
 
